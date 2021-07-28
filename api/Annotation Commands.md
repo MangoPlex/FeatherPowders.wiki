@@ -24,6 +24,15 @@ class MyCommand extends Command {
 
 That's it. You've created new command.
 
+# Register command
+You can register command just like how you do with ``CommandExecutor``:
+
+```java
+getCommand("mycommand").setExecutor(new MyCommand());
+```
+
+Tab completer will be registered as well
+
 # Add subcommand
 To add subcommand, just add new method with ``ArgumentsMatch`` annotation:
 
